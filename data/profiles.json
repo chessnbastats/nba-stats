@@ -2073,6 +2073,20 @@
   "weight": "111 kg",
   "src": "espn"
  },
+ "271": {
+  "name": "Grayson Allen",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3135045.png",
+  "pos": "G",
+  "height": "6' 3\"",
+  "weight": "198 lbs",
+  "birth": "08.10.1995",
+  "draft": {
+   "year": 2018,
+   "round": 1,
+   "pick": 21
+  },
+  "src": "espn"
+ },
  "272": {
   "name": "Christian Anderson",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5060701.png",
