@@ -5,14 +5,14 @@
   "n": {
    "F": 3,
    "G": 1,
-   "C": 1
+   "C": 2
   }
  },
  "2": {
   "pos": "G",
   "name": "Miles Bridges",
   "n": {
-   "G": 4,
+   "G": 5,
    "F": 1
   }
  },
@@ -21,24 +21,24 @@
   "name": "Khaman Maluach",
   "n": {
    "G": 3,
-   "F": 1,
+   "F": 2,
    "C": 1
   }
  },
  "4": {
-  "pos": "G",
+  "pos": "F",
   "name": "Devin Booker",
   "n": {
    "C": 1,
    "G": 2,
-   "F": 2
+   "F": 3
   }
  },
  "5": {
   "pos": "G",
   "name": "Jalen Green",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 2,
    "C": 1
   }
@@ -47,7 +47,7 @@
   "pos": "G",
   "name": "Oso Ighodaro",
   "n": {
-   "G": 3,
+   "G": 4,
    "F": 2
   }
  },
@@ -55,7 +55,8 @@
   "pos": "F",
   "name": "Ryan Dunn",
   "n": {
-   "F": 5
+   "F": 5,
+   "G": 1
   }
  },
  "8": {
@@ -63,7 +64,7 @@
   "name": "Luke Kennard",
   "n": {
    "F": 2,
-   "C": 1,
+   "C": 2,
    "G": 2
   }
  },
@@ -72,16 +73,16 @@
   "name": "Jordan Goodwin",
   "n": {
    "C": 3,
-   "F": 2
+   "F": 3
   }
  },
  "10": {
-  "pos": "G",
+  "pos": "F",
   "name": "Collin Gillespie",
   "n": {
    "G": 2,
    "C": 1,
-   "F": 2
+   "F": 3
   }
  },
  "11": {
@@ -89,14 +90,14 @@
   "name": "Koa Peat",
   "n": {
    "G": 1,
-   "F": 4
+   "F": 5
   }
  },
  "12": {
   "pos": "F",
   "name": "Rasheer Fleming",
   "n": {
-   "F": 5
+   "F": 6
   }
  },
  "13": {
@@ -111,14 +112,14 @@
   "name": "Jamaree Bouyea",
   "n": {
    "C": 1,
-   "G": 4
+   "G": 5
   }
  },
  "15": {
   "pos": "F",
   "name": "Aaron Gordon",
   "n": {
-   "F": 4,
+   "F": 5,
    "PF": 1
   }
  },
@@ -127,7 +128,7 @@
   "name": "Cameron Johnson",
   "n": {
    "G": 1,
-   "F": 2,
+   "F": 3,
    "SF": 1,
    "C": 1
   }
@@ -136,7 +137,7 @@
   "pos": "C",
   "name": "Nikola Jokic",
   "n": {
-   "C": 3,
+   "C": 4,
    "G": 1,
    "F": 1
   }
@@ -147,7 +148,7 @@
   "n": {
    "F": 1,
    "C": 1,
-   "G": 2,
+   "G": 3,
    "PG": 1
   }
  },
@@ -156,23 +157,24 @@
   "name": "Christian Braun",
   "n": {
    "G": 4,
-   "SG": 1
+   "SG": 1,
+   "C": 1
   }
  },
  "20": {
-  "pos": "F",
+  "pos": "C",
   "name": "Marvin Bagley III",
   "n": {
    "F": 2,
    "G": 1,
-   "C": 2
+   "C": 3
   }
  },
  "21": {
   "pos": "G",
   "name": "Trevon Brazile",
   "n": {
-   "G": 3,
+   "G": 4,
    "C": 1,
    "F": 1
   }
@@ -182,7 +184,7 @@
   "name": "DeMar DeRozan",
   "n": {
    "G": 3,
-   "F": 2
+   "F": 3
   }
  },
  "23": {
@@ -191,14 +193,14 @@
   "n": {
    "C": 1,
    "F": 1,
-   "G": 3
+   "G": 4
   }
  },
  "24": {
   "pos": "F",
   "name": "Zeke Nnaji",
   "n": {
-   "F": 5
+   "F": 6
   }
  },
  "25": {
@@ -219,7 +221,8 @@
   "pos": "G",
   "name": "Ryan Nembhard",
   "n": {
-   "G": 3
+   "G": 3,
+   "C": 1
   }
  },
  "28": {
@@ -228,7 +231,7 @@
   "n": {
    "F": 2,
    "G": 1,
-   "C": 1
+   "C": 2
   }
  },
  "29": {
@@ -236,7 +239,8 @@
   "name": "Gui Santos",
   "n": {
    "F": 3,
-   "G": 2
+   "G": 2,
+   "C": 1
   }
  },
  "30": {
@@ -244,15 +248,15 @@
   "name": "Yaxel Lendeborg",
   "n": {
    "F": 2,
-   "G": 3
+   "G": 4
   }
  },
  "32": {
-  "pos": "G",
+  "pos": "F",
   "name": "Brandin Podziemski",
   "n": {
    "G": 2,
-   "F": 2,
+   "F": 3,
    "C": 1
   }
  },
@@ -261,7 +265,7 @@
   "name": "Georges Niang",
   "n": {
    "C": 1,
-   "G": 4
+   "G": 5
   }
  },
  "34": {
@@ -269,14 +273,14 @@
   "name": "Malevy Leons",
   "n": {
    "G": 2,
-   "F": 3
+   "F": 4
   }
  },
  "35": {
   "pos": "G",
   "name": "Al Horford",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 2
   }
  },
@@ -285,7 +289,7 @@
   "name": "Charles Bassey",
   "n": {
    "C": 3,
-   "F": 1,
+   "F": 2,
    "G": 1
   }
  },
@@ -294,31 +298,31 @@
   "name": "Gary Payton II",
   "n": {
    "F": 3,
-   "G": 2
+   "G": 3
   }
  },
  "38": {
-  "pos": "G",
+  "pos": "F",
   "name": "De'Anthony Melton",
   "n": {
    "G": 2,
    "C": 1,
-   "F": 2
+   "F": 3
   }
  },
  "39": {
-  "pos": "G",
+  "pos": "F",
   "name": "Brandon Williams",
   "n": {
    "G": 1,
-   "F": 1
+   "F": 2
   }
  },
  "40": {
   "pos": "G",
   "name": "LJ Cryer",
   "n": {
-   "G": 3,
+   "G": 4,
    "F": 2
   }
  },
@@ -327,7 +331,7 @@
   "name": "Will Richard",
   "n": {
    "G": 2,
-   "C": 1,
+   "C": 2,
    "F": 2
   }
  },
@@ -335,7 +339,7 @@
   "pos": "F",
   "name": "Jake LaRavia",
   "n": {
-   "F": 3,
+   "F": 4,
    "G": 1,
    "C": 1
   }
@@ -345,14 +349,14 @@
   "name": "Walker Kessler",
   "n": {
    "F": 1,
-   "G": 3
+   "G": 4
   }
  },
  "44": {
   "pos": "G",
   "name": "Matisse Thybulle",
   "n": {
-   "G": 2,
+   "G": 3,
    "C": 2,
    "F": 1
   }
@@ -362,7 +366,7 @@
   "name": "Luka Doncic",
   "n": {
    "G": 3,
-   "C": 1,
+   "C": 2,
    "F": 1
   }
  },
@@ -370,7 +374,7 @@
   "pos": "F",
   "name": "Austin Reaves",
   "n": {
-   "F": 1
+   "F": 2
   }
  },
  "47": {
@@ -378,7 +382,7 @@
   "name": "Jarred Vanderbilt",
   "n": {
    "G": 3,
-   "F": 1,
+   "F": 2,
    "C": 1
   }
  },
@@ -387,23 +391,24 @@
   "name": "Sandro Mamukelashvili",
   "n": {
    "C": 3,
-   "F": 2
+   "F": 2,
+   "G": 1
   }
  },
  "49": {
   "pos": "F",
   "name": "Collin Sexton",
   "n": {
-   "G": 1,
+   "G": 2,
    "F": 3,
    "C": 1
   }
  },
  "50": {
-  "pos": "F",
+  "pos": "G",
   "name": "Quentin Grimes",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 3
   }
  },
@@ -418,21 +423,21 @@
   "pos": "G",
   "name": "Jaden Hardy",
   "n": {
-   "G": 5
+   "G": 6
   }
  },
  "54": {
   "pos": "F",
   "name": "Kevon Looney",
   "n": {
-   "F": 5
+   "F": 6
   }
  },
  "56": {
   "pos": "G",
   "name": "Jaden McDaniels",
   "n": {
-   "G": 4,
+   "G": 5,
    "F": 1,
    "C": 1
   }
@@ -442,14 +447,15 @@
   "name": "Jonathan Kuminga",
   "n": {
    "F": 5,
-   "G": 1
+   "G": 1,
+   "C": 1
   }
  },
  "58": {
   "pos": "G",
   "name": "Rudy Gobert",
   "n": {
-   "G": 4,
+   "G": 5,
    "C": 1,
    "F": 1
   }
@@ -460,7 +466,7 @@
   "n": {
    "G": 2,
    "C": 1,
-   "F": 3
+   "F": 4
   }
  },
  "60": {
@@ -473,10 +479,10 @@
   }
  },
  "61": {
-  "pos": "C",
+  "pos": "F",
   "name": "Trey Lyles",
   "n": {
-   "F": 2,
+   "F": 3,
    "C": 3,
    "G": 1
   }
@@ -485,14 +491,14 @@
   "pos": "F",
   "name": "Cody Williams",
   "n": {
-   "F": 6
+   "F": 7
   }
  },
  "63": {
   "pos": "F",
   "name": "Isaiah Evans",
   "n": {
-   "F": 5,
+   "F": 6,
    "G": 1
   }
  },
@@ -500,25 +506,25 @@
   "pos": "G",
   "name": "Joan Beringer",
   "n": {
-   "G": 4,
+   "G": 5,
    "C": 1,
    "F": 1
   }
  },
  "66": {
-  "pos": "G",
+  "pos": "C",
   "name": "Terrence Shannon Jr.",
   "n": {
    "G": 2,
    "F": 2,
-   "C": 2
+   "C": 3
   }
  },
  "67": {
   "pos": "G",
   "name": "Bones Hyland",
   "n": {
-   "G": 3,
+   "G": 4,
    "F": 1,
    "C": 2
   }
@@ -528,14 +534,15 @@
   "name": "Zyon Pullin",
   "n": {
    "G": 2,
-   "C": 2
+   "C": 2,
+   "F": 1
   }
  },
  "69": {
   "pos": "F",
   "name": "Derrick Jones Jr.",
   "n": {
-   "C": 2,
+   "C": 3,
    "F": 4
   }
  },
@@ -543,7 +550,7 @@
   "pos": "F",
   "name": "Rui Hachimura",
   "n": {
-   "F": 5,
+   "F": 6,
    "G": 1
   }
  },
@@ -551,7 +558,7 @@
   "pos": "G",
   "name": "Isaiah Jackson",
   "n": {
-   "G": 3,
+   "G": 4,
    "C": 3
   }
  },
@@ -559,7 +566,7 @@
   "pos": "G",
   "name": "Kris Dunn",
   "n": {
-   "G": 3,
+   "G": 4,
    "F": 3
   }
  },
@@ -568,7 +575,7 @@
   "name": "Darius Garland",
   "n": {
    "F": 4,
-   "G": 1,
+   "G": 2,
    "C": 1
   }
  },
@@ -576,7 +583,7 @@
   "pos": "F",
   "name": "Baba Miller",
   "n": {
-   "F": 2,
+   "F": 3,
    "G": 2,
    "C": 2
   }
@@ -593,7 +600,7 @@
   "pos": "C",
   "name": "Brook Lopez",
   "n": {
-   "G": 1,
+   "G": 2,
    "C": 5
   }
  },
@@ -603,7 +610,7 @@
   "n": {
    "C": 1,
    "G": 4,
-   "F": 1
+   "F": 2
   }
  },
  "79": {
@@ -615,11 +622,11 @@
   }
  },
  "80": {
-  "pos": "F",
+  "pos": "G",
   "name": "Gradey Dick",
   "n": {
    "F": 3,
-   "G": 3
+   "G": 4
   }
  },
  "81": {
@@ -628,15 +635,15 @@
   "n": {
    "C": 3,
    "F": 2,
-   "G": 1
+   "G": 2
   }
  },
  "82": {
-  "pos": "F",
+  "pos": "G",
   "name": "Jalen Pickett",
   "n": {
    "F": 1,
-   "G": 1
+   "G": 2
   }
  },
  "83": {
@@ -870,14 +877,15 @@
   "name": "Giannis Antetokounmpo",
   "n": {
    "F": 2,
-   "C": 1
+   "C": 1,
+   "G": 1
   }
  },
  "112": {
   "pos": "F",
   "name": "Andrew Wiggins",
   "n": {
-   "F": 2,
+   "F": 3,
    "G": 1,
    "C": 1
   }
@@ -886,7 +894,7 @@
   "pos": "C",
   "name": "Bam Adebayo",
   "n": {
-   "C": 2,
+   "C": 3,
    "G": 2
   }
  },
@@ -894,7 +902,8 @@
   "pos": "G",
   "name": "Klay Thompson",
   "n": {
-   "G": 4
+   "G": 4,
+   "F": 1
   }
  },
  "115": {
@@ -903,7 +912,7 @@
   "n": {
    "C": 1,
    "F": 1,
-   "G": 2
+   "G": 3
   }
  },
  "116": {
@@ -911,7 +920,8 @@
   "name": "Bobby Portis",
   "n": {
    "C": 2,
-   "F": 2
+   "F": 2,
+   "G": 1
   }
  },
  "117": {
@@ -919,7 +929,7 @@
   "name": "Simone Fontecchio",
   "n": {
    "G": 1,
-   "F": 2,
+   "F": 3,
    "C": 1
   }
  },
@@ -928,14 +938,14 @@
   "name": "Myron Gardner",
   "n": {
    "F": 3,
-   "G": 1
+   "G": 2
   }
  },
  "119": {
   "pos": "F",
   "name": "Nikola Jovic",
   "n": {
-   "F": 3,
+   "F": 4,
    "C": 1
   }
  },
@@ -944,21 +954,22 @@
   "name": "Nick Richards",
   "n": {
    "F": 1,
-   "C": 3
+   "C": 4
   }
  },
  "121": {
   "pos": "G",
   "name": "Tim Hardaway Jr.",
   "n": {
-   "G": 4
+   "G": 4,
+   "C": 1
   }
  },
  "122": {
   "pos": "G",
   "name": "Dru Smith",
   "n": {
-   "G": 4
+   "G": 5
   }
  },
  "123": {
@@ -966,14 +977,14 @@
   "name": "Pelle Larsson",
   "n": {
    "C": 3,
-   "G": 1
+   "G": 2
   }
  },
  "124": {
   "pos": "G",
   "name": "Ryan Conwell",
   "n": {
-   "G": 4
+   "G": 5
   }
  },
  "125": {
@@ -1091,11 +1102,11 @@
   }
  },
  "139": {
-  "pos": "G",
+  "pos": "F",
   "name": "Scottie Barnes",
   "n": {
    "G": 2,
-   "F": 2
+   "F": 3
   }
  },
  "140": {
@@ -1103,24 +1114,25 @@
   "name": "Jakob Poeltl",
   "n": {
    "F": 2,
-   "C": 3
+   "C": 3,
+   "G": 1
   }
  },
  "141": {
-  "pos": "G",
+  "pos": "F",
   "name": "Immanuel Quickley",
   "n": {
    "C": 1,
    "G": 2,
-   "F": 2
+   "F": 3
   }
  },
  "142": {
-  "pos": "C",
+  "pos": "F",
   "name": "Ja'Kobe Walter",
   "n": {
    "C": 2,
-   "F": 2,
+   "F": 3,
    "G": 1
   }
  },
@@ -1128,7 +1140,7 @@
   "pos": "F",
   "name": "Trayce Jackson-Davis",
   "n": {
-   "F": 2,
+   "F": 3,
    "G": 2,
    "C": 1
   }
@@ -1137,7 +1149,7 @@
   "pos": "F",
   "name": "Jamison Battle",
   "n": {
-   "F": 3,
+   "F": 4,
    "G": 2
   }
  },
@@ -1146,14 +1158,15 @@
   "name": "Collin Murray-Boyles",
   "n": {
    "F": 4,
-   "G": 1
+   "G": 1,
+   "C": 1
   }
  },
  "146": {
   "pos": "F",
   "name": "Allen Graves",
   "n": {
-   "F": 4,
+   "F": 5,
    "G": 1
   }
  },
@@ -1161,7 +1174,7 @@
   "pos": "G",
   "name": "Jamal Shead",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 2,
    "C": 1
   }
@@ -1170,7 +1183,7 @@
   "pos": "F",
   "name": "Kyle Anderson",
   "n": {
-   "F": 4,
+   "F": 5,
    "C": 1
   }
  },
@@ -1178,14 +1191,15 @@
   "pos": "G",
   "name": "Jaden Bradley",
   "n": {
-   "G": 4
+   "G": 5
   }
  },
  "150": {
   "pos": "F",
   "name": "Alijah Martin",
   "n": {
-   "F": 5
+   "F": 5,
+   "G": 1
   }
  },
  "151": {
@@ -1193,14 +1207,15 @@
   "name": "Franz Wagner",
   "n": {
    "F": 4,
-   "PF": 1
+   "PF": 1,
+   "G": 1
   }
  },
  "152": {
   "pos": "C",
   "name": "Wendell Carter Jr.",
   "n": {
-   "C": 3,
+   "C": 4,
    "F": 1,
    "G": 1
   }
@@ -1212,7 +1227,7 @@
    "C": 1,
    "F": 2,
    "SG": 1,
-   "G": 1
+   "G": 2
   }
  },
  "154": {
@@ -1220,7 +1235,7 @@
   "name": "Anthony Black",
   "n": {
    "F": 2,
-   "C": 1,
+   "C": 2,
    "SF": 1
   }
  },
@@ -1228,7 +1243,7 @@
   "pos": "G",
   "name": "Jase Richardson",
   "n": {
-   "G": 4,
+   "G": 5,
    "F": 1
   }
  },
@@ -1237,14 +1252,14 @@
   "name": "Jamal Cain",
   "n": {
    "C": 1,
-   "F": 4
+   "F": 5
   }
  },
  "157": {
   "pos": "F",
   "name": "Tristan da Silva",
   "n": {
-   "F": 2,
+   "F": 3,
    "G": 2,
    "C": 1
   }
@@ -1254,7 +1269,7 @@
   "name": "Nikola Vucevic",
   "n": {
    "C": 3,
-   "F": 1,
+   "F": 2,
    "G": 1
   }
  },
@@ -1262,7 +1277,7 @@
   "pos": "F",
   "name": "Goga Bitadze",
   "n": {
-   "F": 2,
+   "F": 3,
    "G": 1,
    "C": 2
   }
@@ -1271,7 +1286,7 @@
   "pos": "G",
   "name": "Alex Morales",
   "n": {
-   "G": 4,
+   "G": 5,
    "C": 1
   }
  },
@@ -1279,7 +1294,7 @@
   "pos": "F",
   "name": "Jevon Carter",
   "n": {
-   "F": 4,
+   "F": 5,
    "G": 1
   }
  },
@@ -1289,15 +1304,16 @@
   "n": {
    "C": 2,
    "PF": 1,
-   "F": 1
+   "F": 1,
+   "G": 1
   }
  },
  "164": {
-  "pos": "C",
+  "pos": "F",
   "name": "Jayson Tatum",
   "n": {
    "C": 1,
-   "F": 1,
+   "F": 2,
    "SF": 1,
    "G": 1
   }
@@ -1310,19 +1326,19 @@
   }
  },
  "166": {
-  "pos": "F",
+  "pos": "G",
   "name": "Derrick White",
   "n": {
    "F": 2,
-   "G": 2,
+   "G": 3,
    "PG": 1
   }
  },
  "167": {
-  "pos": "F",
+  "pos": "G",
   "name": "Jordan Walsh",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 3
   }
  },
@@ -1330,7 +1346,7 @@
   "pos": "F",
   "name": "Sam Hauser",
   "n": {
-   "F": 3,
+   "F": 4,
    "G": 1,
    "SG": 1
   }
@@ -1339,7 +1355,7 @@
   "pos": "C",
   "name": "Chris Cenac Jr.",
   "n": {
-   "G": 1,
+   "G": 2,
    "C": 3,
    "F": 1
   }
@@ -1350,23 +1366,23 @@
   "n": {
    "G": 3,
    "F": 1,
-   "C": 1
+   "C": 2
   }
  },
  "171": {
-  "pos": "G",
+  "pos": "C",
   "name": "Neemias Queta",
   "n": {
    "F": 1,
    "G": 2,
-   "C": 2
+   "C": 3
   }
  },
  "172": {
   "pos": "F",
   "name": "Payton Pritchard",
   "n": {
-   "F": 2,
+   "F": 3,
    "G": 2,
    "C": 1
   }
@@ -1375,16 +1391,16 @@
   "pos": "G",
   "name": "Ron Harper Jr.",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 2,
    "C": 1
   }
  },
  "174": {
-  "pos": "G",
+  "pos": "F",
   "name": "Baylor Scheierman",
   "n": {
-   "F": 2,
+   "F": 3,
    "G": 3
   }
  },
@@ -1393,7 +1409,8 @@
   "name": "Hugo Gonzalez",
   "n": {
    "F": 4,
-   "G": 1
+   "G": 1,
+   "C": 1
   }
  },
  "176": {
@@ -1401,7 +1418,7 @@
   "name": "Mike Conley",
   "n": {
    "G": 4,
-   "F": 1
+   "F": 2
   }
  },
  "177": {
@@ -1635,15 +1652,15 @@
   "name": "John Collins",
   "n": {
    "F": 4,
-   "C": 2
+   "C": 3
   }
  },
  "207": {
-  "pos": "F",
+  "pos": "C",
   "name": "Paul Reed",
   "n": {
    "F": 3,
-   "C": 3
+   "C": 4
   }
  },
  "208": {
@@ -1658,7 +1675,7 @@
   "pos": "G",
   "name": "Ausar Thompson",
   "n": {
-   "G": 3,
+   "G": 4,
    "F": 1,
    "C": 1,
    "PF": 1
@@ -1669,7 +1686,8 @@
   "name": "Tolu Smith",
   "n": {
    "F": 5,
-   "C": 1
+   "C": 1,
+   "G": 1
   }
  },
  "211": {
@@ -1677,21 +1695,21 @@
   "name": "Ronald Holland II",
   "n": {
    "F": 2,
-   "G": 1
+   "G": 2
   }
  },
  "212": {
   "pos": "C",
   "name": "Isaac Jones",
   "n": {
-   "C": 4
+   "C": 5
   }
  },
  "213": {
   "pos": "F",
   "name": "Javonte Green",
   "n": {
-   "F": 4,
+   "F": 5,
    "G": 2
   }
  },
@@ -1699,17 +1717,17 @@
   "pos": "G",
   "name": "Kevin Huerter",
   "n": {
-   "G": 4,
+   "G": 5,
    "F": 1,
    "SF": 1
   }
  },
  "215": {
-  "pos": "F",
+  "pos": "G",
   "name": "Chaz Lanier",
   "n": {
    "C": 1,
-   "G": 2,
+   "G": 3,
    "F": 3
   }
  },
@@ -1718,7 +1736,7 @@
   "name": "Daniss Jenkins",
   "n": {
    "F": 2,
-   "C": 1,
+   "C": 2,
    "G": 2,
    "PG": 1
   }
@@ -1727,7 +1745,7 @@
   "pos": "G",
   "name": "Elijah Harkless",
   "n": {
-   "C": 1,
+   "C": 2,
    "F": 2,
    "G": 3
   }
@@ -1838,14 +1856,14 @@
   "pos": "F",
   "name": "OG Anunoby",
   "n": {
-   "F": 2
+   "F": 3
   }
  },
  "233": {
   "pos": "G",
   "name": "Karl-Anthony Towns",
   "n": {
-   "C": 1,
+   "C": 2,
    "G": 3,
    "F": 1
   }
@@ -1864,7 +1882,7 @@
   "name": "Mikal Bridges",
   "n": {
    "G": 5,
-   "C": 1
+   "C": 2
   }
  },
  "236": {
@@ -1872,7 +1890,7 @@
   "name": "Jalen Brunson",
   "n": {
    "C": 4,
-   "F": 1,
+   "F": 2,
    "G": 1
   }
  },
@@ -1889,7 +1907,8 @@
   "pos": "G",
   "name": "Jordan Clarkson",
   "n": {
-   "G": 2
+   "G": 2,
+   "C": 1
   }
  },
  "239": {
@@ -1897,7 +1916,7 @@
   "name": "Landry Shamet",
   "n": {
    "F": 4,
-   "G": 2
+   "G": 3
   }
  },
  "240": {
@@ -1906,7 +1925,7 @@
   "n": {
    "C": 2,
    "F": 1,
-   "G": 1
+   "G": 2
   }
  },
  "241": {
@@ -1914,7 +1933,7 @@
   "name": "Tyler Kolek",
   "n": {
    "C": 3,
-   "G": 2,
+   "G": 3,
    "F": 1
   }
  },
@@ -1922,7 +1941,7 @@
   "pos": "F",
   "name": "Tyler Nickel",
   "n": {
-   "F": 2
+   "F": 3
   }
  },
  "243": {
@@ -1936,7 +1955,7 @@
   "pos": "F",
   "name": "Pacome Dadiet",
   "n": {
-   "F": 4,
+   "F": 5,
    "C": 1,
    "G": 1
   }
@@ -1945,7 +1964,7 @@
   "pos": "F",
   "name": "Mohamed Diawara",
   "n": {
-   "F": 6
+   "F": 7
   }
  },
  "246": {
@@ -1953,7 +1972,7 @@
   "name": "James Wiseman",
   "n": {
    "C": 4,
-   "F": 1,
+   "F": 2,
    "G": 1
   }
  },
@@ -2186,10 +2205,10 @@
   }
  },
  "274": {
-  "pos": "C",
+  "pos": "F",
   "name": "Toumani Camara",
   "n": {
-   "F": 2,
+   "F": 3,
    "G": 1,
    "C": 3
   }
@@ -2198,7 +2217,7 @@
   "pos": "F",
   "name": "Deni Avdija",
   "n": {
-   "F": 3,
+   "F": 4,
    "G": 3
   }
  },
@@ -2206,7 +2225,7 @@
   "pos": "F",
   "name": "Donovan Clingan",
   "n": {
-   "G": 1,
+   "G": 2,
    "F": 4,
    "C": 1
   }
@@ -2224,22 +2243,22 @@
   "pos": "G",
   "name": "Ja Morant",
   "n": {
-   "G": 4
+   "G": 5
   }
  },
  "279": {
   "pos": "F",
   "name": "John Tonje",
   "n": {
-   "F": 4,
+   "F": 5,
    "C": 1
   }
  },
  "280": {
-  "pos": "C",
+  "pos": "G",
   "name": "Micah Potter",
   "n": {
-   "G": 2,
+   "G": 3,
    "C": 3,
    "F": 1
   }
@@ -2248,7 +2267,7 @@
   "pos": "G",
   "name": "Branden Carlson",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 2,
    "C": 2
   }
@@ -2266,7 +2285,7 @@
   "pos": "G",
   "name": "Jrue Holiday",
   "n": {
-   "G": 3,
+   "G": 4,
    "C": 1,
    "F": 2
   }
@@ -2275,7 +2294,7 @@
   "pos": "G",
   "name": "Scoot Henderson",
   "n": {
-   "F": 1,
+   "F": 2,
    "G": 4,
    "C": 1
   }
@@ -2286,7 +2305,7 @@
   "n": {
    "C": 2,
    "F": 3,
-   "G": 1
+   "G": 2
   }
  },
  "287": {
@@ -2294,7 +2313,7 @@
   "name": "Cedric Coward",
   "n": {
    "G": 4,
-   "F": 2
+   "F": 3
   }
  },
  "288": {
@@ -2309,7 +2328,7 @@
   "pos": "F",
   "name": "Jaylen Wells",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 4
   }
  },
@@ -2327,7 +2346,8 @@
   "name": "Ty Jerome",
   "n": {
    "F": 2,
-   "G": 2
+   "G": 2,
+   "C": 1
   }
  },
  "292": {
@@ -2342,7 +2362,7 @@
   "pos": "F",
   "name": "Kris Murray",
   "n": {
-   "F": 4,
+   "F": 5,
    "G": 2
   }
  },
@@ -2351,7 +2371,8 @@
   "name": "Olivier-Maxence Prosper",
   "n": {
    "C": 3,
-   "F": 3
+   "F": 3,
+   "G": 1
   }
  },
  "295": {
@@ -2360,7 +2381,7 @@
   "n": {
    "F": 4,
    "C": 1,
-   "G": 1
+   "G": 2
   }
  },
  "297": {
@@ -2377,14 +2398,14 @@
   "n": {
    "F": 2,
    "C": 1,
-   "G": 1
+   "G": 2
   }
  },
  "299": {
-  "pos": "F",
+  "pos": "C",
   "name": "Quinten Post",
   "n": {
-   "C": 2,
+   "C": 3,
    "F": 3,
    "G": 1
   }
@@ -2393,7 +2414,7 @@
   "pos": "G",
   "name": "Cam Spencer",
   "n": {
-   "G": 4,
+   "G": 5,
    "C": 2
   }
  },
@@ -2402,7 +2423,7 @@
   "name": "Herbert Jones",
   "n": {
    "C": 1,
-   "F": 4
+   "F": 5
   }
  },
  "303": {
@@ -2418,7 +2439,7 @@
   "pos": "F",
   "name": "Trey Murphy III",
   "n": {
-   "F": 3
+   "F": 4
   }
  },
  "305": {
@@ -2426,14 +2447,15 @@
   "name": "Karlo Matkovic",
   "n": {
    "C": 2,
-   "F": 3
+   "F": 3,
+   "G": 1
   }
  },
  "306": {
-  "pos": "G",
+  "pos": "F",
   "name": "Jeremiah Fears",
   "n": {
-   "F": 2,
+   "F": 3,
    "G": 3
   }
  },
@@ -2441,7 +2463,7 @@
   "pos": "G",
   "name": "Trendon Watford",
   "n": {
-   "G": 1
+   "G": 2
   }
  },
  "308": {
@@ -2449,14 +2471,15 @@
   "name": "Derik Queen",
   "n": {
    "F": 2,
-   "C": 3
+   "C": 3,
+   "G": 1
   }
  },
  "309": {
   "pos": "F",
   "name": "Saddiq Bey",
   "n": {
-   "F": 3,
+   "F": 4,
    "C": 2
   }
  },
@@ -2465,7 +2488,8 @@
   "name": "Bryce McGowens",
   "n": {
    "F": 1,
-   "C": 1
+   "C": 1,
+   "G": 1
   }
  },
  "312": {
@@ -2479,14 +2503,15 @@
   "pos": "C",
   "name": "DeAndre Jordan",
   "n": {
-   "C": 5
+   "C": 5,
+   "F": 1
   }
  },
  "314": {
   "pos": "G",
   "name": "AJ Johnson",
   "n": {
-   "G": 4,
+   "G": 5,
    "F": 1
   }
  },
@@ -2494,7 +2519,7 @@
   "pos": "F",
   "name": "Domantas Sabonis",
   "n": {
-   "F": 3,
+   "F": 4,
    "G": 2
   }
  },
@@ -2502,7 +2527,7 @@
   "pos": "G",
   "name": "De'Andre Hunter",
   "n": {
-   "G": 4,
+   "G": 5,
    "F": 1
   }
  },
@@ -2510,7 +2535,7 @@
   "pos": "G",
   "name": "Precious Achiuwa",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 2
   }
  },
@@ -2523,11 +2548,11 @@
   }
  },
  "319": {
-  "pos": "G",
+  "pos": "C",
   "name": "Darius Acuff Jr.",
   "n": {
    "G": 2,
-   "C": 2,
+   "C": 3,
    "F": 1
   }
  },
@@ -2535,7 +2560,7 @@
   "pos": "F",
   "name": "Alex Karaban",
   "n": {
-   "F": 3,
+   "F": 4,
    "C": 2
   }
  },
@@ -2543,7 +2568,7 @@
   "pos": "G",
   "name": "Malik Monk",
   "n": {
-   "G": 2,
+   "G": 3,
    "C": 1,
    "F": 2
   }
@@ -2561,7 +2586,7 @@
   "pos": "F",
   "name": "Emanuel Sharp",
   "n": {
-   "F": 3,
+   "F": 4,
    "G": 2
   }
  },
@@ -2570,7 +2595,8 @@
   "name": "Leaky Black",
   "n": {
    "G": 1,
-   "F": 4
+   "F": 4,
+   "C": 1
   }
  },
  "326": {
@@ -2578,7 +2604,7 @@
   "name": "Daeqwon Plowden",
   "n": {
    "C": 1,
-   "G": 4
+   "G": 5
   }
  },
  "327": {
@@ -2586,7 +2612,8 @@
   "name": "Onyeka Okongwu",
   "n": {
    "C": 3,
-   "G": 1
+   "G": 1,
+   "F": 1
   }
  },
  "328": {
@@ -2595,14 +2622,14 @@
   "n": {
    "F": 2,
    "G": 1,
-   "C": 1
+   "C": 2
   }
  },
  "330": {
   "pos": "G",
   "name": "Nickeil Alexander-Walker",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 2
   }
  },
@@ -2610,7 +2637,7 @@
   "pos": "G",
   "name": "Dyson Daniels",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 2
   }
  },
@@ -2618,14 +2645,14 @@
   "pos": "C",
   "name": "Jock Landale",
   "n": {
-   "C": 2
+   "C": 3
   }
  },
  "333": {
   "pos": "G",
   "name": "Luguentz Dort",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 2
   }
  },
@@ -2633,7 +2660,7 @@
   "pos": "G",
   "name": "Aaron Wiggins",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 2
   }
  },
@@ -2642,14 +2669,14 @@
   "name": "Kingston Flemings",
   "n": {
    "G": 2,
-   "F": 1
+   "F": 2
   }
  },
  "336": {
   "pos": "G",
   "name": "Dorian Finney-Smith",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 2
   }
  },
@@ -2658,21 +2685,22 @@
   "name": "Corey Kispert",
   "n": {
    "F": 1,
-   "G": 3
+   "G": 4
   }
  },
  "339": {
   "pos": "C",
   "name": "Zuby Ejiofor",
   "n": {
-   "C": 4
+   "C": 4,
+   "F": 1
   }
  },
  "340": {
   "pos": "G",
   "name": "Jarrett Allen",
   "n": {
-   "G": 2,
+   "G": 3,
    "C": 2
   }
  },
@@ -2680,16 +2708,16 @@
   "pos": "C",
   "name": "James Harden",
   "n": {
-   "C": 3,
+   "C": 4,
    "F": 1
   }
  },
  "343": {
-  "pos": "F",
+  "pos": "G",
   "name": "Donovan Mitchell",
   "n": {
    "F": 2,
-   "G": 2
+   "G": 3
   }
  },
  "344": {
@@ -2697,14 +2725,15 @@
   "name": "Peyton Watson",
   "n": {
    "C": 1,
-   "G": 2
+   "G": 2,
+   "F": 1
   }
  },
  "345": {
   "pos": "G",
   "name": "Mario Hezonja",
   "n": {
-   "G": 2,
+   "G": 3,
    "C": 1,
    "F": 1
   }
@@ -2713,7 +2742,7 @@
   "pos": "G",
   "name": "Sam Merrill",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 2
   }
  },
@@ -2721,7 +2750,7 @@
   "pos": "G",
   "name": "Jaylon Tyson",
   "n": {
-   "G": 1,
+   "G": 2,
    "F": 1
   }
  },
@@ -2729,7 +2758,7 @@
   "pos": "G",
   "name": "Craig Porter Jr.",
   "n": {
-   "G": 4
+   "G": 5
   }
  },
  "349": {
@@ -2738,7 +2767,7 @@
   "n": {
    "F": 2,
    "G": 1,
-   "C": 1
+   "C": 2
   }
  },
  "351": {
@@ -2746,7 +2775,7 @@
   "name": "Thomas Bryant",
   "n": {
    "G": 3,
-   "F": 1
+   "F": 2
   }
  },
  "353": {
@@ -2843,10 +2872,10 @@
   }
  },
  "364": {
-  "pos": "C",
+  "pos": "G",
   "name": "Jaxson Hayes",
   "n": {
-   "G": 1,
+   "G": 2,
    "F": 1,
    "C": 2
   }
@@ -2856,15 +2885,15 @@
   "name": "Josh Green",
   "n": {
    "G": 5,
-   "F": 1
+   "F": 2
   }
  },
  "366": {
-  "pos": "F",
+  "pos": "C",
   "name": "Keyonte George",
   "n": {
    "F": 2,
-   "C": 2,
+   "C": 3,
    "G": 2
   }
  },
@@ -2873,7 +2902,7 @@
   "name": "Ace Bailey",
   "n": {
    "F": 3,
-   "G": 2,
+   "G": 3,
    "C": 1
   }
  },
@@ -2882,14 +2911,15 @@
   "name": "Darryn Peterson",
   "n": {
    "G": 5,
-   "C": 1
+   "C": 1,
+   "F": 1
   }
  },
  "369": {
   "pos": "G",
   "name": "Brice Sensabaugh",
   "n": {
-   "G": 3,
+   "G": 4,
    "F": 2,
    "C": 1
   }
@@ -2898,7 +2928,7 @@
   "pos": "F",
   "name": "Mo Bamba",
   "n": {
-   "C": 1,
+   "C": 2,
    "F": 3,
    "G": 1
   }
@@ -2916,14 +2946,14 @@
   "name": "Josh Okogie",
   "n": {
    "G": 4,
-   "F": 2
+   "F": 3
   }
  },
  "373": {
   "pos": "G",
   "name": "Isaiah Collier",
   "n": {
-   "G": 5,
+   "G": 6,
    "C": 1
   }
  },
@@ -2931,7 +2961,7 @@
   "pos": "F",
   "name": "Kyle Filipowski",
   "n": {
-   "F": 4,
+   "F": 5,
    "G": 1,
    "C": 1
   }
@@ -2940,7 +2970,7 @@
   "pos": "C",
   "name": "Tony Bradley",
   "n": {
-   "C": 5,
+   "C": 6,
    "F": 1
   }
  },
@@ -2948,7 +2978,7 @@
   "pos": "F",
   "name": "Victor Wembanyama",
   "n": {
-   "F": 4,
+   "F": 5,
    "G": 1
   }
  },
@@ -2956,7 +2986,7 @@
   "pos": "G",
   "name": "De'Aaron Fox",
   "n": {
-   "G": 4
+   "G": 5
   }
  },
  "379": {
@@ -2964,7 +2994,8 @@
   "name": "Devin Vassell",
   "n": {
    "G": 5,
-   "F": 1
+   "F": 1,
+   "C": 1
   }
  },
  "380": {
@@ -2972,7 +3003,8 @@
   "name": "Stephon Castle",
   "n": {
    "F": 5,
-   "G": 1
+   "G": 1,
+   "C": 1
   }
  },
  "381": {
@@ -2980,7 +3012,8 @@
   "name": "Dylan Harper",
   "n": {
    "C": 1,
-   "F": 1
+   "F": 1,
+   "G": 1
   }
  },
  "382": {
@@ -2988,7 +3021,7 @@
   "name": "Keldon Johnson",
   "n": {
    "C": 4,
-   "G": 2
+   "G": 3
   }
  },
  "383": {
@@ -2997,7 +3030,7 @@
   "n": {
    "C": 1,
    "F": 4,
-   "G": 1
+   "G": 2
   }
  },
  "384": {
@@ -3005,7 +3038,7 @@
   "name": "Carter Bryant",
   "n": {
    "C": 1,
-   "F": 4,
+   "F": 5,
    "G": 1
   }
  },
@@ -3014,7 +3047,7 @@
   "name": "Luke Kornet",
   "n": {
    "F": 2,
-   "G": 4
+   "G": 5
   }
  },
  "386": {
@@ -3022,7 +3055,8 @@
   "name": "Harrison Barnes",
   "n": {
    "G": 3,
-   "F": 3
+   "F": 3,
+   "C": 1
   }
  },
  "387": {
@@ -3038,7 +3072,7 @@
   "name": "Tarris Reed Jr.",
   "n": {
    "C": 4,
-   "F": 1,
+   "F": 2,
    "G": 1
   }
  },
@@ -3046,7 +3080,7 @@
   "pos": "G",
   "name": "Jordan McLaughlin",
   "n": {
-   "G": 4,
+   "G": 5,
    "C": 1,
    "F": 1
   }
@@ -3204,7 +3238,7 @@
   "name": "Jordan Poole",
   "n": {
    "F": 2,
-   "G": 3
+   "G": 4
   }
  },
  "411": {
@@ -3220,7 +3254,7 @@
   "name": "Meleek Thomas",
   "n": {
    "G": 2,
-   "F": 1,
+   "F": 2,
    "C": 1
   }
  },
@@ -3229,7 +3263,7 @@
   "name": "Ziaire Williams",
   "n": {
    "G": 2,
-   "F": 3
+   "F": 4
   }
  },
  "416": {
@@ -3237,7 +3271,8 @@
   "name": "Robert Williams III",
   "n": {
    "G": 1,
-   "F": 4
+   "F": 4,
+   "C": 1
   }
  },
  "418": {
@@ -3277,7 +3312,7 @@
   "pos": "G",
   "name": "Jahmai Mashack",
   "n": {
-   "C": 1,
+   "C": 2,
    "G": 4,
    "F": 1
   }
@@ -3286,7 +3321,7 @@
   "pos": "G",
   "name": "Isaiah Joe",
   "n": {
-   "G": 2,
+   "G": 3,
    "C": 1,
    "SG": 1,
    "F": 1
@@ -3298,7 +3333,7 @@
   "n": {
    "G": 3,
    "PG": 1,
-   "F": 1
+   "F": 2
   }
  },
  "441": {
@@ -3313,7 +3348,7 @@
   "pos": "G",
   "name": "Pat Spencer",
   "n": {
-   "G": 1
+   "G": 2
   }
  },
  "443": {
@@ -3336,17 +3371,17 @@
   "pos": "F",
   "name": "Keegan Murray",
   "n": {
-   "F": 4,
+   "F": 5,
    "C": 1
   }
  },
  "447": {
-  "pos": "C",
+  "pos": "G",
   "name": "Yves Missi",
   "n": {
    "C": 2,
    "F": 1,
-   "G": 2
+   "G": 3
   }
  },
  "448": {
@@ -3363,7 +3398,7 @@
   "name": "Jose Alvarado",
   "n": {
    "C": 2,
-   "F": 3,
+   "F": 4,
    "G": 1
   }
  },
@@ -3371,7 +3406,7 @@
   "pos": "F",
   "name": "Alpha Diallo",
   "n": {
-   "F": 5
+   "F": 6
   }
  },
  "454": {
@@ -3379,7 +3414,7 @@
   "name": "Jayson Kent",
   "n": {
    "F": 3,
-   "G": 2,
+   "G": 3,
    "C": 1
   }
  },
@@ -3402,24 +3437,24 @@
   "name": "Adou Thiero",
   "n": {
    "G": 1,
-   "F": 4
+   "F": 5
   }
  },
  "463": {
   "pos": "G",
   "name": "Cameron Carr",
   "n": {
-   "G": 2,
+   "G": 3,
    "F": 2,
    "C": 1
   }
  },
  "466": {
-  "pos": "G",
+  "pos": "F",
   "name": "Spencer Jones",
   "n": {
    "G": 2,
-   "F": 2,
+   "F": 3,
    "C": 1
   }
  },
@@ -3427,7 +3462,7 @@
   "pos": "G",
   "name": "Julian Strawther",
   "n": {
-   "G": 1,
+   "G": 2,
    "F": 1
   }
  },
@@ -3444,7 +3479,7 @@
   "name": "Javon Small",
   "n": {
    "G": 3,
-   "F": 1,
+   "F": 2,
    "C": 1
   }
  },
@@ -3483,7 +3518,8 @@
   "pos": "G",
   "name": "RayJ Dennis",
   "n": {
-   "G": 4
+   "G": 4,
+   "C": 1
   }
  },
  "510": {
@@ -3521,7 +3557,7 @@
   "n": {
    "G": 3,
    "C": 1,
-   "F": 1
+   "F": 2
   }
  },
  "541": {
@@ -3529,7 +3565,14 @@
   "name": "Malachi Smith",
   "n": {
    "C": 1,
-   "G": 2
+   "G": 3
+  }
+ },
+ "551": {
+  "pos": "F",
+  "name": "Amari Williams",
+  "n": {
+   "F": 1
   }
  },
  "559": {
@@ -3573,7 +3616,7 @@
   "pos": "F",
   "name": "Johni Broome",
   "n": {
-   "F": 3,
+   "F": 4,
    "G": 1
   }
  },
@@ -3582,7 +3625,8 @@
   "name": "Brandon Ingram",
   "n": {
    "F": 1,
-   "G": 2
+   "G": 2,
+   "C": 1
   }
  },
  "589": {
@@ -3598,7 +3642,7 @@
   "name": "Max Strus",
   "n": {
    "G": 4,
-   "F": 2
+   "F": 3
   }
  },
  "595": {
@@ -3619,21 +3663,21 @@
   "pos": "G",
   "name": "Zack Austin",
   "n": {
-   "G": 1
+   "G": 2
   }
  },
  "610": {
   "pos": "C",
   "name": "Khalifa Diop",
   "n": {
-   "C": 1
+   "C": 2
   }
  },
  "614": {
   "pos": "G",
   "name": "Jusuf Nurkic",
   "n": {
-   "G": 1
+   "G": 2
   }
  },
  "632": {
@@ -3667,7 +3711,7 @@
   "name": "Mason Plumlee",
   "n": {
    "G": 1,
-   "C": 4
+   "C": 5
   }
  },
  "655": {
@@ -3681,7 +3725,7 @@
   "pos": "G",
   "name": "Gabe Vincent",
   "n": {
-   "G": 2
+   "G": 3
   }
  },
  "677": {
@@ -3712,7 +3756,8 @@
   "pos": "G",
   "name": "Lawson Lovering",
   "n": {
-   "G": 1
+   "G": 1,
+   "C": 1
   }
  },
  "30557": {

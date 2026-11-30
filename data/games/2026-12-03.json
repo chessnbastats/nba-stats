@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-03",
+ "demo": false,
+ "complete": false,
+ "updatedAt": "2026-11-30T23:06:11.124Z",
+ "games": [
+  {
+   "id": 1625982,
+   "date": "2026-12-03",
+   "start": "2026-12-04T03:00:00.000Z",
+   "status": "scheduled",
+   "statusText": "Scheduled",
+   "home": {
+    "id": 31,
+    "name": "Portland Trail Blazers",
+    "short": "Trail Blazers",
+    "abbr": "POR",
+    "logo": "https://highlightly.net/nba/images/teams/31.png",
+    "score": null
+   },
+   "away": {
+    "id": 45,
+    "name": "Utah Jazz",
+    "short": "Jazz",
+    "abbr": "UTAH",
+    "logo": "https://highlightly.net/nba/images/teams/45.png",
+    "score": null
+   },
+   "players": []
+  },
+  {
+   "id": 1625980,
+   "date": "2026-12-03",
+   "start": "2026-12-04T01:00:00.000Z",
+   "status": "scheduled",
+   "statusText": "Scheduled",
+   "home": {
+    "id": 27,
+    "name": "Chicago Bulls",
+    "short": "Bulls",
+    "abbr": "CHI",
+    "logo": "https://highlightly.net/nba/images/teams/27.png",
+    "score": null
+   },
+   "away": {
+    "id": 35,
+    "name": "Cleveland Cavaliers",
+    "short": "Cavaliers",
+    "abbr": "CLE",
+    "logo": "https://highlightly.net/nba/images/teams/35.png",
+    "score": null
+   },
+   "players": []
+  },
+  {
+   "id": 1625979,
+   "date": "2026-12-03",
+   "start": "2026-12-04T00:30:00.000Z",
+   "status": "scheduled",
+   "statusText": "Scheduled",
+   "home": {
+    "id": 1,
+    "name": "Miami Heat",
+    "short": "Heat",
+    "abbr": "MIA",
+    "logo": "https://highlightly.net/nba/images/teams/1.png",
+    "score": null
+   },
+   "away": {
+    "id": 50,
+    "name": "Washington Wizards",
+    "short": "Wizards",
+    "abbr": "WSH",
+    "logo": "https://highlightly.net/nba/images/teams/50.png",
+    "score": null
+   },
+   "players": []
+  }
+ ]
+}
