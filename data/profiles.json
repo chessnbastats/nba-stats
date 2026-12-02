@@ -1569,6 +1569,16 @@
   "weight": "82 kg",
   "src": "espn"
  },
+ "205": {
+  "name": "Duncan Robinson",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3157465.png",
+  "pos": "F",
+  "height": "6' 7\"",
+  "weight": "215 lbs",
+  "birth": "22.04.1994",
+  "draft": null,
+  "src": "espn"
+ },
  "206": {
   "name": "John Collins",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3908845.png",
@@ -2377,6 +2387,20 @@
   "weight": "86 kg",
   "src": "espn"
  },
+ "311": {
+  "name": "Bennedict Mathurin",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4683634.png",
+  "pos": "G",
+  "height": "6' 5\"",
+  "weight": "210 lbs",
+  "birth": "19.06.2002",
+  "draft": {
+   "year": 2022,
+   "round": 1,
+   "pick": 6
+  },
+  "src": "espn"
+ },
  "312": {
   "name": "Julian Reese",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4683742.png",
@@ -3097,6 +3121,20 @@
   "weight": "88 kg",
   "src": "espn"
  },
+ "410": {
+  "name": "Cam Whitmore",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5105592.png",
+  "pos": "F",
+  "height": "6' 6\"",
+  "weight": "230 lbs",
+  "birth": "08.07.2004",
+  "draft": {
+   "year": 2023,
+   "round": 1,
+   "pick": 20
+  },
+  "src": "espn"
+ },
  "411": {
   "name": "Jaylen Brown",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3917376.png",
@@ -3145,6 +3183,20 @@
   "weight": "88 kg",
   "src": "espn"
  },
+ "423": {
+  "name": "Tyrese Haliburton",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4396993.png",
+  "pos": "G",
+  "height": "6' 5\"",
+  "weight": "185 lbs",
+  "birth": "29.02.2000",
+  "draft": {
+   "year": 2020,
+   "round": 1,
+   "pick": 12
+  },
+  "src": "espn"
+ },
  "424": {
   "name": "Alex Caruso",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/2991350.png",
@@ -3183,6 +3235,14 @@
   "pos": "G",
   "height": "1,96 m",
   "weight": "93 kg",
+  "src": "espn"
+ },
+ "440": {
+  "name": "Joshua Jefferson",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4870564.png",
+  "pos": "F",
+  "height": "2,03 m",
+  "weight": "112 kg",
   "src": "espn"
  },
  "441": {
@@ -3433,6 +3493,14 @@
   "weight": "104 kg",
   "src": "espn"
  },
+ "561": {
+  "name": "Vladislav Goldin",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4700818.png",
+  "pos": "C",
+  "height": "2,13 m",
+  "weight": "116 kg",
+  "src": "espn"
+ },
  "563": {
   "name": "Tre Donaldson",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4837356.png",
@@ -3605,6 +3673,20 @@
   "pos": "G",
   "height": "1,85 m",
   "weight": "86 kg",
+  "src": "espn"
+ },
+ "1591": {
+  "name": "Cam Thomas",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432174.png",
+  "pos": "G",
+  "height": "6' 3\"",
+  "weight": "210 lbs",
+  "birth": "13.10.2001",
+  "draft": {
+   "year": 2021,
+   "round": 1,
+   "pick": 27
+  },
   "src": "espn"
  },
  "6955": {
