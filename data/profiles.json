@@ -3183,6 +3183,20 @@
   "weight": "88 kg",
   "src": "espn"
  },
+ "422": {
+  "name": "Kevin Porter Jr.",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png",
+  "pos": "G",
+  "height": "6' 5\"",
+  "weight": "203 lbs",
+  "birth": "04.05.2000",
+  "draft": {
+   "year": 2019,
+   "round": 1,
+   "pick": 30
+  },
+  "src": "espn"
+ },
  "423": {
   "name": "Tyrese Haliburton",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4396993.png",
@@ -3469,6 +3483,20 @@
   "weight": "116 kg",
   "src": "espn"
  },
+ "533": {
+  "name": "Maxime Raynaud",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4898371.png",
+  "pos": "C",
+  "height": "7' 1\"",
+  "weight": "250 lbs",
+  "birth": "07.04.2003",
+  "draft": {
+   "year": 2025,
+   "round": 2,
+   "pick": 42
+  },
+  "src": "espn"
+ },
  "541": {
   "name": "Malachi Smith",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4397784.png",
@@ -3541,6 +3569,16 @@
   "weight": "107 kg",
   "src": "espn"
  },
+ "585": {
+  "name": "Nate Bittle",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432586.png",
+  "pos": "C",
+  "height": "7' 0\"",
+  "weight": "250 lbs",
+  "birth": "03.06.2003",
+  "draft": null,
+  "src": "espn"
+ },
  "588": {
   "name": "Brandon Ingram",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3913176.png",
@@ -3571,6 +3609,14 @@
   "pos": "F",
   "height": "2,11 m",
   "weight": "104 kg",
+  "src": "espn"
+ },
+ "596": {
+  "name": "Tyler Bilodeau",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5105626.png",
+  "pos": "F",
+  "height": "2,03 m",
+  "weight": "103 kg",
   "src": "espn"
  },
  "598": {
