@@ -3635,6 +3635,19 @@
   "weight": "98 kg",
   "src": "espn"
  },
+ "610": {
+  "name": "Khalifa Diop",
+  "photo": null,
+  "pos": "C",
+  "height": "6' 11\"",
+  "weight": "231 lbs",
+  "birth": "15.01.2002",
+  "draft": {
+   "year": 2022,
+   "round": 2,
+   "pick": 39
+  }
+ },
  "614": {
   "name": "Jusuf Nurkic",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3102530.png",
@@ -3647,6 +3660,16 @@
    "round": 1,
    "pick": 16
   },
+  "src": "espn"
+ },
+ "616": {
+  "name": "Chris Youngblood",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4706557.png",
+  "pos": "G",
+  "height": "6' 4\"",
+  "weight": "221 lbs",
+  "birth": "09.02.2002",
+  "draft": null,
   "src": "espn"
  },
  "632": {
