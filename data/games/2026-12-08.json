@@ -1,7 +1,56 @@
 {
  "date": "2026-12-08",
  "demo": false,
- "complete": true,
- "updatedAt": "2026-12-05T18:36:51.573Z",
- "games": []
+ "complete": false,
+ "updatedAt": "2026-12-06T18:30:19.601Z",
+ "games": [
+  {
+   "id": 1976183,
+   "date": "2026-12-08",
+   "start": "2026-12-09T02:30:00.000Z",
+   "status": "scheduled",
+   "statusText": "Scheduled",
+   "home": {
+    "id": 42,
+    "name": "Memphis Grizzlies",
+    "short": "Grizzlies",
+    "abbr": "MEM",
+    "logo": "https://highlightly.net/nba/images/teams/42.png",
+    "score": null
+   },
+   "away": {
+    "id": 37,
+    "name": "San Antonio Spurs",
+    "short": "Spurs",
+    "abbr": "SA",
+    "logo": "https://highlightly.net/nba/images/teams/37.png",
+    "score": null
+   },
+   "players": []
+  },
+  {
+   "id": 1976182,
+   "date": "2026-12-08",
+   "start": "2026-12-09T00:00:00.000Z",
+   "status": "scheduled",
+   "statusText": "Scheduled",
+   "home": {
+    "id": 23,
+    "name": "Atlanta Hawks",
+    "short": "Hawks",
+    "abbr": "ATL",
+    "logo": "https://highlightly.net/nba/images/teams/23.png",
+    "score": null
+   },
+   "away": {
+    "id": 2,
+    "name": "Boston Celtics",
+    "short": "Celtics",
+    "abbr": "BOS",
+    "logo": "https://highlightly.net/nba/images/teams/2.png",
+    "score": null
+   },
+   "players": []
+  }
+ ]
 }
