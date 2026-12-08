@@ -239,6 +239,20 @@
   "weight": "109 kg",
   "src": "espn"
  },
+ "31": {
+  "name": "Stephen Curry",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png",
+  "pos": "G",
+  "height": "6' 2\"",
+  "weight": "185 lbs",
+  "birth": "14.03.1988",
+  "draft": {
+   "year": 2009,
+   "round": 1,
+   "pick": 7
+  },
+  "src": "espn"
+ },
  "32": {
   "name": "Brandin Podziemski",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png",
