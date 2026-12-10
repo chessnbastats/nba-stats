@@ -2335,6 +2335,16 @@
   "weight": "108 kg",
   "src": "espn"
  },
+ "300": {
+  "name": "Scotty Pippen Jr.",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4431785.png",
+  "pos": "G",
+  "height": "6' 2\"",
+  "weight": "170 lbs",
+  "birth": "10.11.2000",
+  "draft": null,
+  "src": "espn"
+ },
  "301": {
   "name": "Cam Spencer",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4433083.png",

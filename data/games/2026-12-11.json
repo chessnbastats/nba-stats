@@ -1,7 +1,32 @@
 {
  "date": "2026-12-11",
  "demo": false,
- "complete": true,
- "updatedAt": "2026-12-08T21:43:22.923Z",
- "games": []
+ "complete": false,
+ "updatedAt": "2026-12-10T00:34:43.045Z",
+ "games": [
+  {
+   "id": 2005529,
+   "date": "2026-12-11",
+   "start": "2026-12-12T01:00:00.000Z",
+   "status": "scheduled",
+   "statusText": "Scheduled",
+   "home": {
+    "id": 2,
+    "name": "Boston Celtics",
+    "short": "Celtics",
+    "abbr": "BOS",
+    "logo": "https://highlightly.net/nba/images/teams/2.png",
+    "score": null
+   },
+   "away": {
+    "id": 37,
+    "name": "San Antonio Spurs",
+    "short": "Spurs",
+    "abbr": "SA",
+    "logo": "https://highlightly.net/nba/images/teams/37.png",
+    "score": null
+   },
+   "players": []
+  }
+ ]
 }
