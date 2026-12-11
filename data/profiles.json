@@ -2649,6 +2649,20 @@
   "weight": "110 kg",
   "src": "espn"
  },
+ "341": {
+  "name": "Evan Mobley",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432158.png",
+  "pos": "C",
+  "height": "6' 11\"",
+  "weight": "215 lbs",
+  "birth": "18.06.2001",
+  "draft": {
+   "year": 2021,
+   "round": 1,
+   "pick": 3
+  },
+  "src": "espn"
+ },
  "342": {
   "name": "James Harden",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3992.png",
