@@ -3177,6 +3177,20 @@
   "weight": "113 kg",
   "src": "espn"
  },
+ "408": {
+  "name": "Dejounte Murray",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3907497.png",
+  "pos": "G",
+  "height": "6' 4\"",
+  "weight": "180 lbs",
+  "birth": "19.09.1996",
+  "draft": {
+   "year": 2016,
+   "round": 1,
+   "pick": 29
+  },
+  "src": "espn"
+ },
  "409": {
   "name": "Jordan Poole",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4277956.png",
@@ -3237,6 +3251,20 @@
   "pos": "G",
   "height": "2,03 m",
   "weight": "91 kg",
+  "src": "espn"
+ },
+ "419": {
+  "name": "Lauri Markkanen",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066336.png",
+  "pos": "F",
+  "height": "7' 1\"",
+  "weight": "240 lbs",
+  "birth": "22.05.1997",
+  "draft": {
+   "year": 2017,
+   "round": 1,
+   "pick": 7
+  },
   "src": "espn"
  },
  "421": {

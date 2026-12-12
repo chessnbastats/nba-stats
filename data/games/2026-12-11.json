@@ -2,21 +2,21 @@
  "date": "2026-12-11",
  "demo": false,
  "complete": false,
- "updatedAt": "2026-12-11T03:00:47.881Z",
+ "updatedAt": "2026-12-12T03:00:33.947Z",
  "games": [
   {
    "id": 2005529,
    "date": "2026-12-11",
    "start": "2026-12-12T01:00:00.000Z",
-   "status": "scheduled",
-   "statusText": "Scheduled",
+   "status": "live",
+   "statusText": "End period",
    "home": {
     "id": 2,
     "name": "Boston Celtics",
     "short": "Celtics",
     "abbr": "BOS",
     "logo": "https://highlightly.net/nba/images/teams/2.png",
-    "score": null
+    "score": 71
    },
    "away": {
     "id": 37,
@@ -24,7 +24,7 @@
     "short": "Spurs",
     "abbr": "SA",
     "logo": "https://highlightly.net/nba/images/teams/37.png",
-    "score": null
+    "score": 59
    },
    "players": []
   }
