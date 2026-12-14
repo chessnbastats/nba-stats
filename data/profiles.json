@@ -503,6 +503,14 @@
   "weight": "104 kg",
   "src": "espn"
  },
+ "65": {
+  "name": "Jaylen Clark",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432247.png",
+  "pos": "G",
+  "height": "1,96 m",
+  "weight": "93 kg",
+  "src": "espn"
+ },
  "66": {
   "name": "Terrence Shannon Jr.",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432847.png",
@@ -3311,6 +3319,14 @@
   "weight": "84 kg",
   "src": "espn"
  },
+ "431": {
+  "name": "Felix Okpara",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5105841.png",
+  "pos": "F",
+  "height": "2,11 m",
+  "weight": "108 kg",
+  "src": "espn"
+ },
  "432": {
   "name": "Carson Cooper",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5105817.png",
@@ -3495,6 +3511,14 @@
   "weight": "86 kg",
   "src": "espn"
  },
+ "489": {
+  "name": "Drew Peterson",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4397689.png",
+  "pos": "F",
+  "height": "2,03 m",
+  "weight": "93 kg",
+  "src": "espn"
+ },
  "491": {
   "name": "Orlando Robinson",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4593049.png",
@@ -3603,6 +3627,14 @@
   "pos": "F",
   "height": "2,13 m",
   "weight": "119 kg",
+  "src": "espn"
+ },
+ "552": {
+  "name": "Dillon Mitchell",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5106283.png",
+  "pos": "F",
+  "height": "2,03 m",
+  "weight": "95 kg",
   "src": "espn"
  },
  "559": {
