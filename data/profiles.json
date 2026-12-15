@@ -1263,6 +1263,16 @@
   "weight": "82 kg",
   "src": "espn"
  },
+ "161": {
+  "name": "Colin Castleton",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4397204.png",
+  "pos": "C",
+  "height": "6' 10\"",
+  "weight": "250 lbs",
+  "birth": "25.05.2000",
+  "draft": null,
+  "src": "espn"
+ },
  "162": {
   "name": "Jevon Carter",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3133635.png",
@@ -3275,6 +3285,20 @@
   },
   "src": "espn"
  },
+ "420": {
+  "name": "Jaren Jackson Jr.",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4277961.png",
+  "pos": "F",
+  "height": "6' 10\"",
+  "weight": "242 lbs",
+  "birth": "15.09.1999",
+  "draft": {
+   "year": 2018,
+   "round": 1,
+   "pick": 4
+  },
+  "src": "espn"
+ },
  "421": {
   "name": "Sean Pedulla",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4709131.png",
@@ -3535,6 +3559,16 @@
   "weight": "98 kg",
   "src": "espn"
  },
+ "495": {
+  "name": "Drew Timme",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4431695.png",
+  "pos": "F",
+  "height": "6' 10\"",
+  "weight": "235 lbs",
+  "birth": "09.09.2000",
+  "draft": null,
+  "src": "espn"
+ },
  "497": {
   "name": "Norchad Omier",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4702134.png",
@@ -3612,6 +3646,15 @@
    "pick": 42
   },
   "src": "espn"
+ },
+ "535": {
+  "name": "John Ukomadu",
+  "photo": null,
+  "pos": "F",
+  "height": "6' 7\"",
+  "weight": "195 lbs",
+  "birth": "30.10.2001",
+  "draft": null
  },
  "541": {
   "name": "Malachi Smith",
@@ -3725,6 +3768,20 @@
   "pos": "G",
   "height": "1,96 m",
   "weight": "98 kg",
+  "src": "espn"
+ },
+ "593": {
+  "name": "Tobias Harris",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/6440.png",
+  "pos": "F",
+  "height": "6' 8\"",
+  "weight": "230 lbs",
+  "birth": "15.07.1992",
+  "draft": {
+   "year": 2011,
+   "round": 1,
+   "pick": 19
+  },
   "src": "espn"
  },
  "595": {
