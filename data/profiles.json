@@ -3447,6 +3447,20 @@
   "weight": "120 kg",
   "src": "espn"
  },
+ "449": {
+  "name": "Jalen Duren",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4433621.png",
+  "pos": "C",
+  "height": "6' 10\"",
+  "weight": "250 lbs",
+  "birth": "18.11.2003",
+  "draft": {
+   "year": 2022,
+   "round": 1,
+   "pick": 13
+  },
+  "src": "espn"
+ },
  "451": {
   "name": "Jose Alvarado",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4277869.png",
