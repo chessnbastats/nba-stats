@@ -599,6 +599,20 @@
   "weight": "128 kg",
   "src": "espn"
  },
+ "77": {
+  "name": "Blake Wesley",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4683935.png",
+  "pos": "G",
+  "height": "6' 4\"",
+  "weight": "190 lbs",
+  "birth": "16.03.2003",
+  "draft": {
+   "year": 2022,
+   "round": 1,
+   "pick": 25
+  },
+  "src": "espn"
+ },
  "78": {
   "name": "Kobe Sanders",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4702352.png",
@@ -3678,6 +3692,14 @@
   "birth": "30.10.2001",
   "draft": null
  },
+ "540": {
+  "name": "Tyreke Key",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4279143.png",
+  "pos": "G",
+  "height": "1,88 m",
+  "weight": "94 kg",
+  "src": "espn"
+ },
  "541": {
   "name": "Malachi Smith",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4397784.png",
@@ -3969,6 +3991,20 @@
   "weight": "233 lbs",
   "birth": "09.05.2003",
   "draft": null,
+  "src": "espn"
+ },
+ "6982": {
+  "name": "Johnny Furphy",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5157066.png",
+  "pos": "G",
+  "height": "6' 8\"",
+  "weight": "200 lbs",
+  "birth": "07.12.2004",
+  "draft": {
+   "year": 2024,
+   "round": 2,
+   "pick": 35
+  },
   "src": "espn"
  },
  "30557": {
