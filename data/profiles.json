@@ -3780,6 +3780,30 @@
   "weight": "107 kg",
   "src": "espn"
  },
+ "577": {
+  "name": "Julian Phillips",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5105553.png",
+  "pos": "F",
+  "height": "6' 6\"",
+  "weight": "198 lbs",
+  "birth": "05.11.2003",
+  "draft": {
+   "year": 2023,
+   "round": 2,
+   "pick": 35
+  },
+  "src": "espn"
+ },
+ "578": {
+  "name": "Quadir Copeland",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4683860.png",
+  "pos": "G",
+  "height": "6' 6\"",
+  "weight": "220 lbs",
+  "birth": "01.09.2003",
+  "draft": null,
+  "src": "espn"
+ },
  "585": {
   "name": "Nate Bittle",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432586.png",
