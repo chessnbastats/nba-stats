@@ -48,7 +48,8 @@
      "oreb": 1,
      "dreb": 1,
      "pf": 2,
-     "pm": -17
+     "pm": -17,
+     "starter": true
     },
     {
      "id": 29,
@@ -71,7 +72,8 @@
      "oreb": 1,
      "dreb": 5,
      "pf": 2,
-     "pm": 12
+     "pm": 12,
+     "starter": true
     },
     {
      "id": 30,
@@ -94,7 +96,8 @@
      "oreb": 3,
      "dreb": 4,
      "pf": 1,
-     "pm": 18
+     "pm": 18,
+     "starter": true
     },
     {
      "id": 31,
@@ -117,7 +120,8 @@
      "oreb": 0,
      "dreb": 3,
      "pf": 2,
-     "pm": -23
+     "pm": -23,
+     "starter": true
     },
     {
      "id": 32,
@@ -140,7 +144,8 @@
      "oreb": 2,
      "dreb": 3,
      "pf": 3,
-     "pm": 7
+     "pm": 7,
+     "starter": true
     },
     {
      "id": 33,
@@ -163,7 +168,8 @@
      "oreb": 0,
      "dreb": 0,
      "pf": 2,
-     "pm": -26
+     "pm": -26,
+     "starter": false
     },
     {
      "id": 35,
@@ -186,7 +192,8 @@
      "oreb": 1,
      "dreb": 6,
      "pf": 2,
-     "pm": 10
+     "pm": 10,
+     "starter": false
     },
     {
      "id": 36,
@@ -209,7 +216,8 @@
      "oreb": 1,
      "dreb": 1,
      "pf": 3,
-     "pm": -7
+     "pm": -7,
+     "starter": false
     },
     {
      "id": 37,
@@ -232,7 +240,8 @@
      "oreb": 4,
      "dreb": 1,
      "pf": 1,
-     "pm": -14
+     "pm": -14,
+     "starter": false
     },
     {
      "id": 39,
@@ -255,7 +264,8 @@
      "oreb": 1,
      "dreb": 3,
      "pf": 0,
-     "pm": 15
+     "pm": 15,
+     "starter": false
     },
     {
      "id": 41,
@@ -278,25 +288,29 @@
      "oreb": 2,
      "dreb": 0,
      "pf": 0,
-     "pm": -15
+     "pm": -15,
+     "starter": false
     },
     {
      "id": 34,
      "name": "Malevy Leons",
      "jersey": 33,
-     "teamId": 43
+     "teamId": 43,
+     "starter": false
     },
     {
      "id": 38,
      "name": "De'Anthony Melton",
      "jersey": 8,
-     "teamId": 43
+     "teamId": 43,
+     "starter": false
     },
     {
      "id": 40,
      "name": "LJ Cryer",
      "jersey": 18,
-     "teamId": 43
+     "teamId": 43,
+     "starter": false
     },
     {
      "id": 16,
@@ -319,7 +333,8 @@
      "oreb": 1,
      "dreb": 4,
      "pf": 4,
-     "pm": 2
+     "pm": 2,
+     "starter": true
     },
     {
      "id": 69,
@@ -342,7 +357,8 @@
      "oreb": 6,
      "dreb": 2,
      "pf": 2,
-     "pm": 11
+     "pm": 11,
+     "starter": true
     },
     {
      "id": 17,
@@ -365,7 +381,8 @@
      "oreb": 6,
      "dreb": 8,
      "pf": 2,
-     "pm": 6
+     "pm": 6,
+     "starter": true
     },
     {
      "id": 18,
@@ -388,7 +405,8 @@
      "oreb": 1,
      "dreb": 2,
      "pf": 1,
-     "pm": 13
+     "pm": 13,
+     "starter": true
     },
     {
      "id": 19,
@@ -411,7 +429,8 @@
      "oreb": 0,
      "dreb": 3,
      "pf": 2,
-     "pm": 4
+     "pm": 4,
+     "starter": true
     },
     {
      "id": 20,
@@ -434,7 +453,8 @@
      "oreb": 1,
      "dreb": 2,
      "pf": 0,
-     "pm": 2
+     "pm": 2,
+     "starter": false
     },
     {
      "id": 26,
@@ -457,7 +477,8 @@
      "oreb": 3,
      "dreb": 2,
      "pf": 2,
-     "pm": -7
+     "pm": -7,
+     "starter": false
     },
     {
      "id": 72,
@@ -480,7 +501,8 @@
      "oreb": 1,
      "dreb": 0,
      "pf": 5,
-     "pm": 6
+     "pm": 6,
+     "starter": false
     },
     {
      "id": 469,
@@ -503,39 +525,46 @@
      "oreb": 0,
      "dreb": 3,
      "pf": 2,
-     "pm": 3
+     "pm": 3,
+     "starter": false
     },
     {
      "id": 453,
      "name": "Alpha Diallo",
      "jersey": 11,
-     "teamId": 3
+     "teamId": 3,
+     "starter": false
     },
     {
      "id": 25,
      "name": "DaRon Holmes II",
      "jersey": 14,
-     "teamId": 3
+     "teamId": 3,
+     "starter": false
     },
     {
      "id": 410,
      "name": "Cam Whitmore",
      "jersey": 0,
-     "teamId": 3
+     "teamId": 3,
+     "starter": false
     },
     {
      "id": 23,
      "name": "Tyus Jones",
      "jersey": 5,
-     "teamId": 3
+     "teamId": 3,
+     "starter": false
     },
     {
      "id": 27,
      "name": "Ryan Nembhard",
      "jersey": 9,
-     "teamId": 3
+     "teamId": 3,
+     "starter": false
     }
-   ]
+   ],
+   "lineupDone": true
   },
   {
    "id": 1863166,
@@ -581,7 +610,8 @@
      "oreb": 1,
      "dreb": 4,
      "pf": 2,
-     "pm": -9
+     "pm": -9,
+     "starter": true
     },
     {
      "id": 58,
@@ -604,7 +634,8 @@
      "oreb": 5,
      "dreb": 8,
      "pf": 2,
-     "pm": -24
+     "pm": -24,
+     "starter": true
     },
     {
      "id": 59,
@@ -627,7 +658,8 @@
      "oreb": 1,
      "dreb": 6,
      "pf": 3,
-     "pm": -12
+     "pm": -12,
+     "starter": true
     },
     {
      "id": 65,
@@ -650,7 +682,8 @@
      "oreb": 1,
      "dreb": 1,
      "pf": 0,
-     "pm": -5
+     "pm": -5,
+     "starter": true
     },
     {
      "id": 60,
@@ -673,7 +706,8 @@
      "oreb": 1,
      "dreb": 5,
      "pf": 1,
-     "pm": -4
+     "pm": -4,
+     "starter": true
     },
     {
      "id": 61,
@@ -696,7 +730,8 @@
      "oreb": 2,
      "dreb": 4,
      "pf": 1,
-     "pm": 5
+     "pm": 5,
+     "starter": false
     },
     {
      "id": 574,
@@ -719,7 +754,8 @@
      "oreb": 2,
      "dreb": 2,
      "pf": 3,
-     "pm": 13
+     "pm": 13,
+     "starter": false
     },
     {
      "id": 501,
@@ -742,7 +778,8 @@
      "oreb": 0,
      "dreb": 0,
      "pf": 3,
-     "pm": 12
+     "pm": 12,
+     "starter": false
     },
     {
      "id": 68,
@@ -765,25 +802,29 @@
      "oreb": 1,
      "dreb": 0,
      "pf": 2,
-     "pm": -11
+     "pm": -11,
+     "starter": false
     },
     {
      "id": 57,
      "name": "Jonathan Kuminga",
      "jersey": 24,
-     "teamId": 41
+     "teamId": 41,
+     "starter": false
     },
     {
      "id": 62,
      "name": "Cody Williams",
      "jersey": 9,
-     "teamId": 41
+     "teamId": 41,
+     "starter": false
     },
     {
      "id": 63,
      "name": "Isaiah Evans",
      "jersey": 33,
-     "teamId": 41
+     "teamId": 41,
+     "starter": false
     },
     {
      "id": 353,
@@ -806,7 +847,8 @@
      "oreb": 3,
      "dreb": 6,
      "pf": 4,
-     "pm": 10
+     "pm": 10,
+     "starter": true
     },
     {
      "id": 424,
@@ -829,7 +871,8 @@
      "oreb": 0,
      "dreb": 2,
      "pf": 0,
-     "pm": 15
+     "pm": 15,
+     "starter": true
     },
     {
      "id": 354,
@@ -852,7 +895,8 @@
      "oreb": 1,
      "dreb": 5,
      "pf": 2,
-     "pm": -8
+     "pm": -8,
+     "starter": true
     },
     {
      "id": 355,
@@ -875,7 +919,8 @@
      "oreb": 1,
      "dreb": 3,
      "pf": 2,
-     "pm": 10
+     "pm": 10,
+     "starter": true
     },
     {
      "id": 356,
@@ -898,7 +943,8 @@
      "oreb": 2,
      "dreb": 3,
      "pf": 0,
-     "pm": 18
+     "pm": 18,
+     "starter": true
     },
     {
      "id": 360,
@@ -921,7 +967,8 @@
      "oreb": 3,
      "dreb": 7,
      "pf": 3,
-     "pm": 3
+     "pm": 3,
+     "starter": false
     },
     {
      "id": 361,
@@ -944,7 +991,8 @@
      "oreb": 2,
      "dreb": 0,
      "pf": 2,
-     "pm": 4
+     "pm": 4,
+     "starter": false
     },
     {
      "id": 322,
@@ -967,7 +1015,8 @@
      "oreb": 0,
      "dreb": 1,
      "pf": 0,
-     "pm": -8
+     "pm": -8,
+     "starter": false
     },
     {
      "id": 655,
@@ -990,7 +1039,8 @@
      "oreb": 0,
      "dreb": 2,
      "pf": 2,
-     "pm": 9
+     "pm": 9,
+     "starter": false
     },
     {
      "id": 363,
@@ -1013,21 +1063,25 @@
      "oreb": 0,
      "dreb": 1,
      "pf": 0,
-     "pm": -18
+     "pm": -18,
+     "starter": false
     },
     {
      "id": 359,
      "name": "Brooks Barnhizer",
      "jersey": 23,
-     "teamId": 38
+     "teamId": 38,
+     "starter": false
     },
     {
      "id": 362,
      "name": "Josh Dix",
      "jersey": 21,
-     "teamId": 38
+     "teamId": 38,
+     "starter": false
     }
-   ]
+   ],
+   "lineupDone": true
   },
   {
    "id": 1863165,
@@ -1073,7 +1127,8 @@
      "oreb": 3,
      "dreb": 2,
      "pf": 2,
-     "pm": -4
+     "pm": -4,
+     "starter": true
     },
     {
      "id": 43,
@@ -1096,7 +1151,8 @@
      "oreb": 7,
      "dreb": 8,
      "pf": 4,
-     "pm": -7
+     "pm": -7,
+     "starter": true
     },
     {
      "id": 44,
@@ -1119,7 +1175,8 @@
      "oreb": 1,
      "dreb": 1,
      "pf": 2,
-     "pm": 1
+     "pm": 1,
+     "starter": true
     },
     {
      "id": 46,
@@ -1142,7 +1199,8 @@
      "oreb": 3,
      "dreb": 4,
      "pf": 2,
-     "pm": -6
+     "pm": -6,
+     "starter": true
     },
     {
      "id": 50,
@@ -1165,7 +1223,8 @@
      "oreb": 1,
      "dreb": 1,
      "pf": 2,
-     "pm": -10
+     "pm": -10,
+     "starter": true
     },
     {
      "id": 47,
@@ -1188,7 +1247,8 @@
      "oreb": 2,
      "dreb": 4,
      "pf": 2,
-     "pm": -4
+     "pm": -4,
+     "starter": false
     },
     {
      "id": 48,
@@ -1211,7 +1271,8 @@
      "oreb": 0,
      "dreb": 1,
      "pf": 2,
-     "pm": -13
+     "pm": -13,
+     "starter": false
     },
     {
      "id": 414,
@@ -1234,7 +1295,8 @@
      "oreb": 1,
      "dreb": 1,
      "pf": 3,
-     "pm": -24
+     "pm": -24,
+     "starter": false
     },
     {
      "id": 460,
@@ -1257,7 +1319,8 @@
      "oreb": 0,
      "dreb": 1,
      "pf": 3,
-     "pm": -19
+     "pm": -19,
+     "starter": false
     },
     {
      "id": 49,
@@ -1280,7 +1343,8 @@
      "oreb": 2,
      "dreb": 2,
      "pf": 2,
-     "pm": -18
+     "pm": -18,
+     "starter": false
     },
     {
      "id": 51,
@@ -1303,7 +1367,8 @@
      "oreb": 0,
      "dreb": 1,
      "pf": 0,
-     "pm": -2
+     "pm": -2,
+     "starter": false
     },
     {
      "id": 53,
@@ -1326,7 +1391,8 @@
      "oreb": 0,
      "dreb": 0,
      "pf": 0,
-     "pm": -2
+     "pm": -2,
+     "starter": false
     },
     {
      "id": 463,
@@ -1349,13 +1415,15 @@
      "oreb": 1,
      "dreb": 0,
      "pf": 0,
-     "pm": -2
+     "pm": -2,
+     "starter": false
     },
     {
      "id": 54,
      "name": "Kevon Looney",
      "jersey": 55,
-     "teamId": 4
+     "teamId": 4,
+     "starter": false
     },
     {
      "id": 220,
@@ -1378,7 +1446,8 @@
      "oreb": 1,
      "dreb": 11,
      "pf": 0,
-     "pm": 8
+     "pm": 8,
+     "starter": true
     },
     {
      "id": 225,
@@ -1401,7 +1470,8 @@
      "oreb": 1,
      "dreb": 1,
      "pf": 3,
-     "pm": -2
+     "pm": -2,
+     "starter": true
     },
     {
      "id": 411,
@@ -1424,7 +1494,8 @@
      "oreb": 2,
      "dreb": 1,
      "pf": 4,
-     "pm": 4
+     "pm": 4,
+     "starter": true
     },
     {
      "id": 223,
@@ -1447,7 +1518,8 @@
      "oreb": 0,
      "dreb": 4,
      "pf": 1,
-     "pm": 19
+     "pm": 19,
+     "starter": true
     },
     {
      "id": 224,
@@ -1470,7 +1542,8 @@
      "oreb": 3,
      "dreb": 3,
      "pf": 2,
-     "pm": -1
+     "pm": -1,
+     "starter": true
     },
     {
      "id": 221,
@@ -1493,7 +1566,8 @@
      "oreb": 0,
      "dreb": 4,
      "pf": 1,
-     "pm": 25
+     "pm": 25,
+     "starter": false
     },
     {
      "id": 445,
@@ -1516,7 +1590,8 @@
      "oreb": 1,
      "dreb": 2,
      "pf": 0,
-     "pm": -3
+     "pm": -3,
+     "starter": false
     },
     {
      "id": 229,
@@ -1539,7 +1614,8 @@
      "oreb": 0,
      "dreb": 1,
      "pf": 0,
-     "pm": -2
+     "pm": -2,
+     "starter": false
     },
     {
      "id": 636,
@@ -1562,7 +1638,8 @@
      "oreb": 2,
      "dreb": 2,
      "pf": 3,
-     "pm": 28
+     "pm": 28,
+     "starter": false
     },
     {
      "id": 637,
@@ -1585,7 +1662,8 @@
      "oreb": 3,
      "dreb": 0,
      "pf": 1,
-     "pm": -2
+     "pm": -2,
+     "starter": false
     },
     {
      "id": 226,
@@ -1608,7 +1686,8 @@
      "oreb": 1,
      "dreb": 2,
      "pf": 3,
-     "pm": 14
+     "pm": 14,
+     "starter": false
     },
     {
      "id": 227,
@@ -1631,7 +1710,8 @@
      "oreb": 0,
      "dreb": 1,
      "pf": 0,
-     "pm": 24
+     "pm": 24,
+     "starter": false
     },
     {
      "id": 228,
@@ -1654,9 +1734,11 @@
      "oreb": 0,
      "dreb": 0,
      "pf": 1,
-     "pm": -2
+     "pm": -2,
+     "starter": false
     }
-   ]
+   ],
+   "lineupDone": true
   },
   {
    "id": 1863164,
@@ -1702,7 +1784,8 @@
      "oreb": 0,
      "dreb": 3,
      "pf": 1,
-     "pm": 43
+     "pm": 43,
+     "starter": true
     },
     {
      "id": 164,
@@ -1725,7 +1808,8 @@
      "oreb": 0,
      "dreb": 4,
      "pf": 0,
-     "pm": 33
+     "pm": 33,
+     "starter": true
     },
     {
      "id": 171,
@@ -1748,7 +1832,8 @@
      "oreb": 1,
      "dreb": 8,
      "pf": 1,
-     "pm": 31
+     "pm": 31,
+     "starter": true
     },
     {
      "id": 166,
@@ -1771,7 +1856,8 @@
      "oreb": 1,
      "dreb": 5,
      "pf": 3,
-     "pm": 35
+     "pm": 35,
+     "starter": true
     },
     {
      "id": 167,
@@ -1794,7 +1880,8 @@
      "oreb": 4,
      "dreb": 3,
      "pf": 1,
-     "pm": 27
+     "pm": 27,
+     "starter": true
     },
     {
      "id": 168,
@@ -1817,7 +1904,8 @@
      "oreb": 0,
      "dreb": 1,
      "pf": 0,
-     "pm": -5
+     "pm": -5,
+     "starter": false
     },
     {
      "id": 552,
@@ -1840,7 +1928,8 @@
      "oreb": 0,
      "dreb": 3,
      "pf": 0,
-     "pm": 7
+     "pm": 7,
+     "starter": false
     },
     {
      "id": 169,
@@ -1863,7 +1952,8 @@
      "oreb": 0,
      "dreb": 2,
      "pf": 0,
-     "pm": 2
+     "pm": 2,
+     "starter": false
     },
     {
      "id": 170,
@@ -1886,7 +1976,8 @@
      "oreb": 3,
      "dreb": 2,
      "pf": 0,
-     "pm": 7
+     "pm": 7,
+     "starter": false
     },
     {
      "id": 165,
@@ -1909,7 +2000,8 @@
      "oreb": 3,
      "dreb": 3,
      "pf": 5,
-     "pm": 8
+     "pm": 8,
+     "starter": false
     },
     {
      "id": 176,
@@ -1932,7 +2024,8 @@
      "oreb": 0,
      "dreb": 1,
      "pf": 0,
-     "pm": 7
+     "pm": 7,
+     "starter": false
     },
     {
      "id": 172,
@@ -1955,7 +2048,8 @@
      "oreb": 1,
      "dreb": 1,
      "pf": 2,
-     "pm": 11
+     "pm": 11,
+     "starter": false
     },
     {
      "id": 173,
@@ -1978,7 +2072,8 @@
      "oreb": 1,
      "dreb": 0,
      "pf": 2,
-     "pm": 7
+     "pm": 7,
+     "starter": false
     },
     {
      "id": 174,
@@ -2001,7 +2096,8 @@
      "oreb": 0,
      "dreb": 4,
      "pf": 0,
-     "pm": 14
+     "pm": 14,
+     "starter": false
     },
     {
      "id": 175,
@@ -2024,7 +2120,8 @@
      "oreb": 0,
      "dreb": 0,
      "pf": 0,
-     "pm": 3
+     "pm": 3,
+     "starter": false
     },
     {
      "id": 111,
@@ -2047,7 +2144,8 @@
      "oreb": 1,
      "dreb": 6,
      "pf": 2,
-     "pm": -35
+     "pm": -35,
+     "starter": true
     },
     {
      "id": 113,
@@ -2070,7 +2168,8 @@
      "oreb": 2,
      "dreb": 5,
      "pf": 3,
-     "pm": -31
+     "pm": -31,
+     "starter": true
     },
     {
      "id": 114,
@@ -2093,7 +2192,8 @@
      "oreb": 0,
      "dreb": 2,
      "pf": 0,
-     "pm": -27
+     "pm": -27,
+     "starter": true
     },
     {
      "id": 115,
@@ -2116,7 +2216,8 @@
      "oreb": 1,
      "dreb": 2,
      "pf": 3,
-     "pm": -25
+     "pm": -25,
+     "starter": true
     },
     {
      "id": 123,
@@ -2139,7 +2240,8 @@
      "oreb": 0,
      "dreb": 1,
      "pf": 1,
-     "pm": -28
+     "pm": -28,
+     "starter": true
     },
     {
      "id": 112,
@@ -2162,7 +2264,8 @@
      "oreb": 2,
      "dreb": 1,
      "pf": 0,
-     "pm": -15
+     "pm": -15,
+     "starter": false
     },
     {
      "id": 116,
@@ -2185,7 +2288,8 @@
      "oreb": 0,
      "dreb": 2,
      "pf": 1,
-     "pm": -5
+     "pm": -5,
+     "starter": false
     },
     {
      "id": 117,
@@ -2208,7 +2312,8 @@
      "oreb": 0,
      "dreb": 1,
      "pf": 0,
-     "pm": -4
+     "pm": -4,
+     "starter": false
     },
     {
      "id": 118,
@@ -2231,7 +2336,8 @@
      "oreb": 0,
      "dreb": 1,
      "pf": 1,
-     "pm": -13
+     "pm": -13,
+     "starter": false
     },
     {
      "id": 119,
@@ -2254,7 +2360,8 @@
      "oreb": 0,
      "dreb": 0,
      "pf": 0,
-     "pm": -13
+     "pm": -13,
+     "starter": false
     },
     {
      "id": 120,
@@ -2277,7 +2384,8 @@
      "oreb": 0,
      "dreb": 1,
      "pf": 0,
-     "pm": -4
+     "pm": -4,
+     "starter": false
     },
     {
      "id": 121,
@@ -2300,7 +2408,8 @@
      "oreb": 0,
      "dreb": 0,
      "pf": 1,
-     "pm": -5
+     "pm": -5,
+     "starter": false
     },
     {
      "id": 122,
@@ -2323,7 +2432,8 @@
      "oreb": 2,
      "dreb": 2,
      "pf": 1,
-     "pm": -20
+     "pm": -20,
+     "starter": false
     },
     {
      "id": 124,
@@ -2346,15 +2456,18 @@
      "oreb": 1,
      "dreb": 1,
      "pf": 1,
-     "pm": -5
+     "pm": -5,
+     "starter": false
     },
     {
      "id": 561,
      "name": "Vladislav Goldin",
      "jersey": 50,
-     "teamId": 1
+     "teamId": 1,
+     "starter": false
     }
-   ]
+   ],
+   "lineupDone": true
   },
   {
    "id": 1863163,
@@ -2400,7 +2513,8 @@
      "oreb": 1,
      "dreb": 5,
      "pf": 4,
-     "pm": -2
+     "pm": -2,
+     "starter": true
     },
     {
      "id": 233,
@@ -2423,7 +2537,8 @@
      "oreb": 3,
      "dreb": 8,
      "pf": 6,
-     "pm": -2
+     "pm": -2,
+     "starter": true
     },
     {
      "id": 234,
@@ -2446,7 +2561,8 @@
      "oreb": 2,
      "dreb": 8,
      "pf": 5,
-     "pm": 10
+     "pm": 10,
+     "starter": true
     },
     {
      "id": 235,
@@ -2469,7 +2585,8 @@
      "oreb": 1,
      "dreb": 5,
      "pf": 4,
-     "pm": 0
+     "pm": 0,
+     "starter": true
     },
     {
      "id": 236,
@@ -2492,7 +2609,8 @@
      "oreb": 1,
      "dreb": 6,
      "pf": 1,
-     "pm": 5
+     "pm": 5,
+     "starter": true
     },
     {
      "id": 244,
@@ -2515,7 +2633,8 @@
      "oreb": 1,
      "dreb": 0,
      "pf": 0,
-     "pm": 0
+     "pm": 0,
+     "starter": false
     },
     {
      "id": 246,
@@ -2538,7 +2657,8 @@
      "oreb": 1,
      "dreb": 1,
      "pf": 3,
-     "pm": -6
+     "pm": -6,
+     "starter": false
     },
     {
      "id": 238,
@@ -2561,7 +2681,8 @@
      "oreb": 0,
      "dreb": 2,
      "pf": 3,
-     "pm": 0
+     "pm": 0,
+     "starter": false
     },
     {
      "id": 451,
@@ -2584,7 +2705,8 @@
      "oreb": 1,
      "dreb": 2,
      "pf": 2,
-     "pm": -11
+     "pm": -11,
+     "starter": false
     },
     {
      "id": 241,
@@ -2607,25 +2729,29 @@
      "oreb": 0,
      "dreb": 1,
      "pf": 2,
-     "pm": -4
+     "pm": -4,
+     "starter": false
     },
     {
      "id": 243,
      "name": "Dalton Knecht",
      "jersey": 1,
-     "teamId": 26
+     "teamId": 26,
+     "starter": false
     },
     {
      "id": 237,
      "name": "Andre Drummond",
      "jersey": 0,
-     "teamId": 26
+     "teamId": 26,
+     "starter": false
     },
     {
      "id": 247,
      "name": "Jaden Akins",
      "jersey": 14,
-     "teamId": 26
+     "teamId": 26,
+     "starter": false
     },
     {
      "id": 383,
@@ -2648,7 +2774,8 @@
      "oreb": 3,
      "dreb": 2,
      "pf": 2,
-     "pm": -8
+     "pm": -8,
+     "starter": true
     },
     {
      "id": 377,
@@ -2671,7 +2798,8 @@
      "oreb": 3,
      "dreb": 10,
      "pf": 4,
-     "pm": 4
+     "pm": 4,
+     "starter": true
     },
     {
      "id": 379,
@@ -2694,7 +2822,8 @@
      "oreb": 1,
      "dreb": 6,
      "pf": 2,
-     "pm": -2
+     "pm": -2,
+     "starter": true
     },
     {
      "id": 380,
@@ -2717,7 +2846,8 @@
      "oreb": 1,
      "dreb": 2,
      "pf": 5,
-     "pm": -3
+     "pm": -3,
+     "starter": true
     },
     {
      "id": 381,
@@ -2740,7 +2870,8 @@
      "oreb": 1,
      "dreb": 2,
      "pf": 1,
-     "pm": -6
+     "pm": -6,
+     "starter": true
     },
     {
      "id": 593,
@@ -2763,7 +2894,8 @@
      "oreb": 2,
      "dreb": 6,
      "pf": 4,
-     "pm": 10
+     "pm": 10,
+     "starter": false
     },
     {
      "id": 384,
@@ -2786,7 +2918,8 @@
      "oreb": 1,
      "dreb": 3,
      "pf": 1,
-     "pm": 10
+     "pm": 10,
+     "starter": false
     },
     {
      "id": 385,
@@ -2809,7 +2942,8 @@
      "oreb": 0,
      "dreb": 3,
      "pf": 0,
-     "pm": -2
+     "pm": -2,
+     "starter": false
     },
     {
      "id": 443,
@@ -2832,33 +2966,39 @@
      "oreb": 0,
      "dreb": 0,
      "pf": 0,
-     "pm": 7
+     "pm": 7,
+     "starter": false
     },
     {
      "id": 386,
      "name": "Harrison Barnes",
      "jersey": 40,
-     "teamId": 37
+     "teamId": 37,
+     "starter": false
     },
     {
      "id": 387,
      "name": "David Jones Garcia",
      "jersey": 25,
-     "teamId": 37
+     "teamId": 37,
+     "starter": false
     },
     {
      "id": 388,
      "name": "Tarris Reed Jr.",
      "jersey": 10,
-     "teamId": 37
+     "teamId": 37,
+     "starter": false
     },
     {
      "id": 389,
      "name": "Jordan McLaughlin",
      "jersey": 0,
-     "teamId": 37
+     "teamId": 37,
+     "starter": false
     }
-   ]
+   ],
+   "lineupDone": true
   }
  ]
 }

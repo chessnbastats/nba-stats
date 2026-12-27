@@ -1423,6 +1423,20 @@
   "weight": "95 kg",
   "src": "espn"
  },
+ "179": {
+  "name": "Caleb Wilson",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5095151.png",
+  "pos": "F",
+  "height": "6' 9\"",
+  "weight": "211 lbs",
+  "birth": "18.07.2006",
+  "draft": {
+   "year": 2026,
+   "round": 1,
+   "pick": 4
+  },
+  "src": "espn"
+ },
  "180": {
   "name": "Norman Powell",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/2595516.png",
@@ -3483,6 +3497,14 @@
   },
   "src": "espn"
  },
+ "450": {
+  "name": "Michael Ajayi",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5176517.png",
+  "pos": "F",
+  "height": "2,01 m",
+  "weight": "103 kg",
+  "src": "espn"
+ },
  "451": {
   "name": "Jose Alvarado",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4277869.png",
@@ -3860,6 +3882,14 @@
   },
   "src": "espn"
  },
+ "594": {
+  "name": "Tarik Biberovic",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5148538.png",
+  "pos": "F",
+  "height": "2,01 m",
+  "weight": "99 kg",
+  "src": "espn"
+ },
  "595": {
   "name": "Grant Nelson",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4702670.png",
@@ -4205,6 +4235,14 @@
   "pos": "F",
   "height": "2,01 m",
   "weight": "101 kg",
+  "src": "espn"
+ },
+ "238969": {
+  "name": "Kylan Boswell",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4684269.png",
+  "pos": "G",
+  "height": "1,85 m",
+  "weight": "103 kg",
   "src": "espn"
  },
  "37330862": {
