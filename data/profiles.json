@@ -415,6 +415,14 @@
   "weight": "95 kg",
   "src": "espn"
  },
+ "52": {
+  "name": "Chris Manon",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4702972.png",
+  "pos": "G",
+  "height": "1,93 m",
+  "weight": "95 kg",
+  "src": "espn"
+ },
  "53": {
   "name": "Jaden Hardy",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4868423.png",
@@ -3544,6 +3552,15 @@
   "height": "2,06 m",
   "weight": "107 kg",
   "src": "espn"
+ },
+ "458": {
+  "name": "Rafael Castro",
+  "photo": null,
+  "pos": "F",
+  "height": "6' 9\"",
+  "weight": "224 lbs",
+  "birth": "30.03.2003",
+  "draft": null
  },
  "460": {
   "name": "Adou Thiero",
