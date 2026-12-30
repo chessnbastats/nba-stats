@@ -2277,6 +2277,14 @@
   "weight": "100 kg",
   "src": "espn"
  },
+ "284": {
+  "name": "Vit Krejci",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4578893.png",
+  "pos": "G",
+  "height": "2,03 m",
+  "weight": "88 kg",
+  "src": "espn"
+ },
  "285": {
   "name": "Scoot Henderson",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4683678.png",
@@ -2621,6 +2629,20 @@
   "pos": "F",
   "height": "2,03 m",
   "weight": "99 kg",
+  "src": "espn"
+ },
+ "329": {
+  "name": "CJ McCollum",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/2490149.png",
+  "pos": "G",
+  "height": "6' 3\"",
+  "weight": "190 lbs",
+  "birth": "19.09.1991",
+  "draft": {
+   "year": 2013,
+   "round": 1,
+   "pick": 10
+  },
   "src": "espn"
  },
  "330": {
