@@ -2607,6 +2607,20 @@
   "weight": "95 kg",
   "src": "espn"
  },
+ "325": {
+  "name": "Jonathan Mogbo",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5107897.png",
+  "pos": "F",
+  "height": "6' 9\"",
+  "weight": "225 lbs",
+  "birth": "29.10.2001",
+  "draft": {
+   "year": 2024,
+   "round": 2,
+   "pick": 31
+  },
+  "src": "espn"
+ },
  "326": {
   "name": "Daeqwon Plowden",
   "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4279318.png",
@@ -3447,6 +3461,14 @@
   "pos": "G",
   "height": "1,96 m",
   "weight": "93 kg",
+  "src": "espn"
+ },
+ "438": {
+  "name": "Cason Wallace",
+  "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4683692.png",
+  "pos": "G",
+  "height": "1,91 m",
+  "weight": "88 kg",
   "src": "espn"
  },
  "440": {
